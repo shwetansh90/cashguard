@@ -1,0 +1,38 @@
+{
+ "three-strikes rule": {
+  "stopped_share": [
+   0.5192307692307693,
+   0.5615384615384615,
+   0.6346153846153846
+  ],
+  "false_alarms_per_day": 4.476923076923077,
+  "average_precision": 0.4061863968664151
+ },
+ "logistic regression": {
+  "stopped_share": [
+   0.7884615384615384,
+   0.8423076923076923,
+   0.8846153846153846
+  ],
+  "false_alarms_per_day": 2.2153846153846155,
+  "average_precision": 0.7688378577516153
+ },
+ "random forest": {
+  "stopped_share": [
+   0.8461538461538461,
+   0.8711538461538462,
+   0.8942307692307693
+  ],
+  "false_alarms_per_day": 3.046153846153846,
+  "average_precision": 0.8476257842602422
+ },
+ "gradient boosting": {
+  "stopped_share": [
+   0.8461538461538461,
+   0.8846153846153847,
+   0.9423076923076923
+  ],
+  "false_alarms_per_day": 3.246153846153846,
+  "average_precision": 0.8474769465446672
+ }
+}

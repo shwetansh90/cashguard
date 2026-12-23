@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CASHGUARD</title>
+<link rel="stylesheet" href="style.css">
+
+<header>
+  <a class="name" href="#game">CASHGUARD</a>
+  <nav><a href="#game">Play a case</a><a href="#results">Does it work?</a><a href="#limits">What it can't do</a></nav>
+</header>
+
+<main>
+  <section id="game">
+    <div class="intro">
+      <h1>Somebody here is holding stolen money.</h1>
+      <p>Scam victims are paying into one of these six accounts right now. In about an hour it walks out of an ATM as cash. Watch the payments and freeze the account you don't trust. You get one freeze.</p>
+    </div>
+    <div class="bar">
+      <output id="clock">--:--</output>
+      <div class="track"><i id="progress"></i></div>
+      <button id="play" class="main">Start the clock</button>
+      <button id="next">Another case</button>
+    </div>
+    <p id="status" role="status">Six accounts, one crew. Take a look at the ages and balances first.</p>
+    <div id="books"></div>
+    <div id="verdict" hidden></div>
+    <div id="report" hidden></div>
+  </section>
+
+  <section id="results">
+    <h2>Does it work?</h2>
+    <p id="headline"></p>
+    <div id="bars"></div>
+    <p class="small">A ring counts as stopped only if the alert came before the first rupee left the ATM. Every method was allowed the same budget of about five false alarms a day, set on earlier days.</p>
+    <div class="two">
+      <div><h3>Where it struggles</h3><ul id="hard"></ul></div>
+      <div><h3>Guessing the ATM area</h3><p id="places"></p></div>
+    </div>
+  </section>
+
+  <section id="limits">
+    <h2>What it can't do</h2>
+    <p>All of this is simulated. I built the bank, so the fraud follows rules I wrote, and real crews don't. The numbers show that the method works on this kind of behaviour. They say nothing about how it would do at a real bank.</p>
+    <p>The first version scored 100%, which was the bug. My innocent customers were too simple, so anything unusual was guilty. I gave them salaries, side businesses and quiet accounts, and let crews warm up new accounts. The score came down to something I believe.</p>
+    <p>A freeze hurts when it's wrong. Someone collecting for a school trip looks a lot like a mule, so this should start a phone call, not close an account by itself.</p>
+  </section>
+</main>
+<script src="app.js"></script>
+</html>

@@ -1,0 +1,119 @@
+{
+ "seed": 7,
+ "chosen": "gradient boosting",
+ "threshold": 0.2770925512188365,
+ "payments_scored": 46115,
+ "mule_share": 0.015699880732950235,
+ "models": {
+  "three-strikes rule": {
+   "average_precision": 0.39217795801220345,
+   "validation": {
+    "rings": 64,
+    "stopped_in_time": 34,
+    "stopped_share": 0.53125,
+    "money_in_reach_share": 0.6453100355920834,
+    "median_warning_min": 39.880766087127995,
+    "false_alarms_per_day": 4.875
+   },
+   "test": {
+    "rings": 104,
+    "stopped_in_time": 49,
+    "stopped_share": 0.47115384615384615,
+    "money_in_reach_share": 0.6481398071774774,
+    "median_warning_min": 38.256887925454066,
+    "false_alarms_per_day": 4.153846153846154
+   }
+  },
+  "logistic regression": {
+   "average_precision": 0.7702499895187517,
+   "validation": {
+    "rings": 64,
+    "stopped_in_time": 58,
+    "stopped_share": 0.90625,
+    "money_in_reach_share": 0.9278807692132414,
+    "median_warning_min": 51.747098872649076,
+    "false_alarms_per_day": 5.0
+   },
+   "test": {
+    "rings": 104,
+    "stopped_in_time": 92,
+    "stopped_share": 0.8846153846153846,
+    "money_in_reach_share": 0.9477717655983727,
+    "median_warning_min": 43.34345360267616,
+    "false_alarms_per_day": 2.8461538461538463
+   }
+  },
+  "random forest": {
+   "average_precision": 0.8401633768315725,
+   "validation": {
+    "rings": 64,
+    "stopped_in_time": 53,
+    "stopped_share": 0.828125,
+    "money_in_reach_share": 0.8409687211417639,
+    "median_warning_min": 50.17646884158603,
+    "false_alarms_per_day": 4.875
+   },
+   "test": {
+    "rings": 104,
+    "stopped_in_time": 85,
+    "stopped_share": 0.8173076923076923,
+    "money_in_reach_share": 0.8509129674074465,
+    "median_warning_min": 43.85486272739945,
+    "false_alarms_per_day": 2.5384615384615383
+   }
+  },
+  "gradient boosting": {
+   "average_precision": 0.8419293734912081,
+   "validation": {
+    "rings": 64,
+    "stopped_in_time": 54,
+    "stopped_share": 0.84375,
+    "money_in_reach_share": 0.842698402768485,
+    "median_warning_min": 48.5474222893281,
+    "false_alarms_per_day": 5.0
+   },
+   "test": {
+    "rings": 104,
+    "stopped_in_time": 92,
+    "stopped_share": 0.8846153846153846,
+    "money_in_reach_share": 0.9307183097744722,
+    "median_warning_min": 44.45491301639413,
+    "false_alarms_per_day": 3.0
+   }
+  }
+ },
+ "places": {
+  "alerts": 90,
+  "top1": 0.34444444444444444,
+  "top3": 0.5222222222222223,
+  "busiest_zones_top3": 0.36666666666666664,
+  "linked_alerts": 44,
+  "linked_top3": 0.7727272727272727
+ },
+ "hard_cases": {
+  "slow rings": {
+   "rings": 23,
+   "stopped_in_time": 20,
+   "stopped_share": 0.8695652173913043,
+   "money_in_reach_share": 0.9003614069353945,
+   "median_warning_min": 156.87869955182396,
+   "false_alarms_per_day": 2.923076923076923
+  },
+  "rented account with a normal past": {
+   "rings": 37,
+   "stopped_in_time": 26,
+   "stopped_share": 0.7027027027027027,
+   "money_in_reach_share": 0.8192048751461334,
+   "median_warning_min": 35.94751207506488,
+   "false_alarms_per_day": 2.923076923076923
+  },
+  "three victims or fewer": {
+   "rings": 22,
+   "stopped_in_time": 16,
+   "stopped_share": 0.7272727272727273,
+   "money_in_reach_share": 0.7277955799077822,
+   "median_warning_min": 34.268583227705676,
+   "false_alarms_per_day": 2.923076923076923
+  }
+ }
+}
